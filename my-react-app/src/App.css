@@ -1,0 +1,11 @@
+#root {
+  margin: 0 auto;
+  padding: 0;
+}
+
+.navbar {
+    background: #05B2DC;
+    color: #DAF7DC;
+    display: flex;
+    justify-content: center;
+}
