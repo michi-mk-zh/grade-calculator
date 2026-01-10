@@ -1,19 +1,15 @@
 import './App.css'
-
-function Nav() {
-    return (
-        <div>
-            <nav  className="navbar">
-                <h1>Grade Calculator</h1>
-            </nav>
-        </div>
-    )
-}
+import  Navbar from './components/Navbar.jsx'
+import Import from "./components/Import.jsx";
 
 function App() {
     return (
-        <div>
-            <Nav></Nav>
+        <div className={"bg-[#9EE493]"}>
+            <Navbar></Navbar>
+            <div className="cotainenr-fluid m-5">
+                <Import></Import>
+            </div>
+
         </div>
     )
 }
